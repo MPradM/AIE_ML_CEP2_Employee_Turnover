@@ -1,0 +1,11 @@
+column,dtype,null_count,null_pct,nunique
+satisfaction_level,float64,0,0.0,92
+last_evaluation,float64,0,0.0,65
+number_project,int64,0,0.0,6
+average_montly_hours,int64,0,0.0,215
+time_spend_company,int64,0,0.0,8
+Work_accident,int64,0,0.0,2
+left,int64,0,0.0,2
+promotion_last_5years,int64,0,0.0,2
+sales,str,0,0.0,10
+salary,str,0,0.0,3

@@ -1,0 +1,61 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.dylib
+
+# Virtual environments & Conda artifacts
+venv/
+.venv/
+env/
+ENV/
+conda-meta/
+.conda/
+
+# Jupyter / VS Code / OS metadata
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Raw dataset & large tabular exports (keep small handoff anchors & .gitkeep)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*.csv
+data/interim/*.parquet
+!data/interim/01_eda_anchor.json
+!data/interim/.gitkeep
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/*.npz
+!data/processed/02_modeling_anchor.json
+!data/processed/03_retention_anchor.json
+!data/processed/.gitkeep
+notebooks/Employee_Turnover_Analytics_Instruction.pdf
+notebooks/Employee_Turnover_Analytics.pdf
+notebooks/P2_Employee_Turnover_Analytics(o).ipynb
+
+
+# Model weights, checkpoints & serialized artifacts
+models/*.joblib
+models/*.pkl
+models/*.keras
+models/*.h5
+models/checkpoints/
+!models/.gitkeep
+
+# Logs & temporary reports
+*.log
+mlruns/
+wandb/
+
+# Outputs: keep generated figures & summary metric tables, ignore scratch dumps
+outputs/figures/*.tmp
+outputs/tables/*.tmp
+!outputs/figures/.gitkeep
+!outputs/tables/.gitkeep
+!outputs/reports/.gitkeep

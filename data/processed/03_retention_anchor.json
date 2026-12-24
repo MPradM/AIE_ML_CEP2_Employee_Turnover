@@ -1,0 +1,18 @@
+{
+  "project": "AIE_ML_CEP2_Employee_Turnover_Analytics",
+  "notebook": "03_retention_risk_zones.ipynb",
+  "best_model": "RandomForest",
+  "test_rows": 3000,
+  "zone_thresholds": {
+    "safe_green": "< 0.20",
+    "low_yellow": "0.20 - 0.60",
+    "medium_orange": "0.60 - 0.90",
+    "high_red": ">= 0.90"
+  },
+  "artifacts": {
+    "scored_test_csv": "data\\processed\\test_turnover_risk_zones.csv",
+    "zone_summary_csv": "outputs\\tables\\03_retention_risk_zones_summary.csv",
+    "strategies_csv": "outputs\\tables\\03_retention_strategies_by_zone.csv",
+    "zone_chart_png": "outputs\\figures\\03_retention_risk_zones.png"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "notebook": "01_eda_exit_clustering.ipynb",
+  "source_file": "ETA_Data.csv",
+  "rows": 14999,
+  "columns": 10,
+  "missing_values_total": 0,
+  "exact_duplicate_rows": 3008,
+  "target_col": "left",
+  "target_counts": {
+    "0": 11428,
+    "1": 3571
+  },
+  "attrition_rate_pct": 23.8083,
+  "random_state": 123,
+  "kmeans_k": 3,
+  "leavers_cluster_centroids": [
+    {
+      "satisfaction_level_centroid": 0.1113205537806169,
+      "last_evaluation_centroid": 0.8708839190628325,
+      "cluster": 0,
+      "count": 939
+    },
+    {
+      "satisfaction_level_centroid": 0.41230353929214153,
+      "last_evaluation_centroid": 0.5172645470905819,
+      "cluster": 1,
+      "count": 1667
+    },
+    {
+      "satisfaction_level_centroid": 0.8080310880829011,
+      "last_evaluation_centroid": 0.9164145077720209,
+      "cluster": 2,
+      "count": 965
+    }
+  ],
+  "artifacts": {
+    "schema_audit_csv": "C:\\Users\\pprad\\PradM_WD\\PyWD\\My_Projects\\AIE_Root\\AIE_ML\\CEP2_Employee_Turnover_Analytics\\outputs\\tables\\01_null_schema_audit.csv",
+    "projects_crosstab_csv": "C:\\Users\\pprad\\PradM_WD\\PyWD\\My_Projects\\AIE_Root\\AIE_ML\\CEP2_Employee_Turnover_Analytics\\outputs\\tables\\01_projects_vs_left_crosstab.csv",
+    "kmeans_summary_csv": "C:\\Users\\pprad\\PradM_WD\\PyWD\\My_Projects\\AIE_Root\\AIE_ML\\CEP2_Employee_Turnover_Analytics\\outputs\\tables\\01_leavers_kmeans_summary.csv"
+  }
+}

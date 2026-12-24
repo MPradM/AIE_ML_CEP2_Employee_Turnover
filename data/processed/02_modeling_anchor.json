@@ -1,0 +1,9 @@
+{
+  "notebook": "02_smote_CV_modeling.ipynb",
+  "best_model": "RandomForest",
+  "random_state": 123,
+  "test_rows": 3000,
+  "predictions_file": "data\\processed\\test_turnover_predictions.parquet",
+  "comparison_table": "outputs\\tables\\02_model_comparison.csv",
+  "best_model_file": "models\\best_turnover_model.joblib"
+}
