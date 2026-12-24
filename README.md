@@ -8,7 +8,7 @@ End-to-end people-analytics and workforce-retention capstone predicting employee
 
 - **Repository:** `https://github.com/MPradM/AIE_ML_CEP2_Employee_Turnover.git`
 - **Author:** Pradipta M. (`MPradM`)
-- **Dataset:** `ETA_Data.csv` (14,999 rows × 10 columns, 0 missing values, 3,008 exact duplicate rows, 23.81% attrition: 11,428 stayed / 3,571 left)[cite: 1, 5, 18]
+- **Dataset:** `ETA_Data.csv` (14,999 rows × 10 columns, 0 missing values, 3,008 exact duplicate rows, 23.81% attrition: 11,428 stayed / 3,571 left)
 
 ---
 
